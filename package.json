@@ -1,0 +1,11 @@
+{
+  "name": "felix-pi",
+  "version": "0.1.0",
+  "description": "Felix planning, design, and agent-workflow skills adapted for Pi.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "felix", "planning", "design", "agent-workflow"],
+  "pi": {
+    "skills": ["./skills/*"]
+  }
+}
