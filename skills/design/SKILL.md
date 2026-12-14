@@ -8,6 +8,8 @@ argument-hint: "A module, feature, screen or flow to design or review"
 
 Be thorough. A design is done when every decision has an owner, every state has a screen, and every gap is written down. Do not change production code in this mode.
 
+Start this skill by running `/mode:design` to lock out write tools for the session. Use `/mode:code` when the design is approved and you are ready to build.
+
 ## Pick the path
 
 Ask the user which applies when it is not clear. Many features need both.

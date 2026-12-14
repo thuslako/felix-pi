@@ -11,6 +11,8 @@ Review the diff between `HEAD` and a fixed point the user supplies, in two parts
 - **Spec**: does the code faithfully implement the originating issue / spec?
 - **Standards**: correctness bugs, and breaks of the repo's documented rules (`AGENTS.md`, `CLAUDE.md`, `CODING_STANDARDS.md`, `CONTRIBUTING.md`).
 
+Start this skill by running `/mode:review` so write tools stay disabled while you review.
+
 ## Process
 
 ### 1. Pin the fixed point

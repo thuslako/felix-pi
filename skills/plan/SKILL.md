@@ -8,6 +8,8 @@ argument-hint: "An idea, feature, question or area to plan"
 
 Turn a loose idea into a clear, written plan. Plan, do not build. When the pull to build is strong, the plan is done.
 
+Start this skill by running `/mode:plan` to lock out write tools for the session. Use `/mode:code` when the plan is approved and you are ready to build.
+
 ## Pick the path
 
 | The user wants… | Path |

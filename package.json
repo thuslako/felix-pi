@@ -1,11 +1,17 @@
 {
   "name": "felix-pi",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Felix planning, design, and agent-workflow skills adapted for Pi.",
   "type": "module",
   "license": "MIT",
   "keywords": ["pi-package", "felix", "planning", "design", "agent-workflow"],
+  "dependencies": {
+    "puppeteer-core": "^23.0.0",
+    "pixelmatch": "^5.3.0",
+    "jimp": "^0.22.0"
+  },
   "pi": {
-    "skills": ["./skills/*"]
+    "skills": ["./skills/*"],
+    "extensions": ["./extensions/mode.ts", "./extensions/visual.ts"]
   }
 }

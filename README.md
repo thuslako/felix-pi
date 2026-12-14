@@ -22,6 +22,19 @@ Felix planning, design, and workflow skills ported for the Pi agent harness.
 | `felix:retro` | Session retro |
 | `felix:writing-for-agents` | Write prompts for agents |
 
+## Extensions
+
+| Command | Use |
+|---|---|
+| `/mode:plan` | Read-only planning mode (blocks `edit`/`write`) |
+| `/mode:design` | Read-only design mode |
+| `/mode:review` | Read-only review mode |
+| `/mode:code` | Restore full coding tools |
+| `/mode:off` | Restore normal tool access |
+| `/visual-check <url-or-path> [compare]` | Capture and optionally compare a screenshot |
+
+The `visual_check` tool is also available to the agent for automated visual regression checks.
+
 ## Install
 
 ```bash
